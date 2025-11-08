@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Histórico Completo da UEFA Champions League</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to bottom, #f0f8ff, #e6f2ff);
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background: linear-gradient(90deg, #1a237e, #3949ab);
+        color: white;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5rem;
+    }
+
+    header p {
+        margin-top: 0.5rem;
+        font-size: 1.1rem;
+        color: #d1c4e9;
+    }
+
+    main {
+        max-width: 1200px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+    }
+
+    section.team {
+        margin-bottom: 3rem;
+        padding: 1rem;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section.team:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    section.team h2 {
+        color: #1a237e;
+        margin-top: 0;
+    }
+
+    section.team img {
+        width: 100%;
+        max-width: 600px;
+        display: block;
+        margin: 1rem auto;
+        border-radius: 10px;
+    }
+
+    video {
+        display: block;
+        margin: 1rem auto;
+        width: 100%;
+        max-width: 700px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .matches {
+        margin-top: 1rem;
+    }
+
+    .matches h3 {
+        color: #3949ab;
+    }
+
+    .matches ul {
+        list-style-type: disc;
+        padding-left: 1.5rem;
+    }
+
+    .matches li a {
+        text-decoration: none;
+        color: #0066cc;
+        transition: color 0.3s;
+    }
+
+    .matches li a:hover {
+        color: #004999;
+    }
+
+    .lineup {
+        display: block;
+        margin-top: 0.5rem;
+        color: #d32f2f;
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+    footer {
+        text-align: center;
+        padding: 2rem 1rem;
+        background: linear-gradient(90deg, #1a237e, #3949ab);
+        color: white;
+        margin-top: 2rem;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Histórico Completo da UEFA Champions League</h1>
+    <p>Explore cada conquista, assista aos vídeos oficiais no site e descubra os 11 iniciais de cada final!</p>
+</header>
+
+<main>
+
+<!-- Estrutura repetível para cada final -->
+<section class="team">
+    <h2>1999 – Manchester United 2‑1 Bayern Munich</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Manchester_United_1999_CCL.jpg" alt="Manchester United 1999 levantando a taça">
+    <video controls>
+        <source src="videos/manu_1999_final.mp4" type="video/mp4">
+        O seu navegador não suporta vídeos.
+    </video>
+    <div class="matches">
+        <h3>Jogos do Manchester United até o título:</h3>
+        <ul>
+            <li><a href="#">Manchester United 2-0 Internazionale (fase de grupos)</a></li>
+            <li><a href="#">Manchester United 3-3 Real Madrid (fase de grupos)</a></li>
+            <li><a href="#">Manchester United 6-2 Brøndby (fase de grupos)</a></li>
+            <li><a href="#">Manchester United 3-2 Bayern Munich (final)</a></li>
+        </ul>
+        <a href="#" class="lineup">Ver 11 iniciais desta final</a>
+    </div>
+</section>
+
+<section class="team">
+    <h2>2001 – Bayern Munich 1‑1 Valencia CF (5‑4 pen)</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Bayern_2001_CCL.jpg" alt="Bayern 2001 levantando a taça">
+    <video controls>
+        <source src="videos/bayern_2001_final.mp4" type="video/mp4">
+        O seu navegador não suporta vídeos.
+    </video>
+    <div class="matches">
+        <h3>Jogos do Bayern Munich até o título:</h3>
+        <ul>
+            <li><a href="#">Bayern 2-0 PSG (fase de grupos)</a></li>
+            <li><a href="#">Bayern 1-0 Manchester United (oitavas)</a></li>
+            <li><a href="#">Bayern 2-1 Real Madrid (quartas)</a></li>
+            <li><a href="#">Bayern 1-1 Valencia CF (5-4 pen, final)</a></li>
+        </ul>
+        <a href="#" class="lineup">Ver 11 iniciais desta final</a>
+    </div>
+</section>
+
+<section class="team">
+    <h2>2005 – Liverpool 3‑3 AC Milan (2‑3 pen)</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Liverpool_2005_CCL.jpg" alt="Liverpool 2005 levantando a taça">
+    <video controls>
+        <source src="videos/liverpool_2005_final.mp4" type="video/mp4">
+        O seu navegador não suporta vídeos.
+    </video>
+    <div class="matches">
+        <h3>Jogos do Liverpool até o título:</h3>
+        <ul>
+            <li><a href="#">Liverpool 2-0 Bayer Leverkusen (fase de grupos)</a></li>
+            <li><a href="#">Liverpool 3-0 Juventus (oitavas)</a></li>
+            <li><a href="#">Liverpool 1-0 Bayern Munich (quartas)</a></li>
+            <li><a href="#">Chelsea 2-3 Liverpool (semifinais)</a></li>
+            <li><a href="#">Liverpool 3-3 AC Milan (2-3 pen, final)</a></li>
+        </ul>
+        <a href="#" class="lineup">Ver 11 iniciais desta final</a>
+    </div>
+</section>
+
+<!-- Replicar esta estrutura para todas as finais de 2006 a 2024 -->
+<!-- Basta substituir título, imagem, vídeo e lista de jogos -->
+
+</main>
+
+<footer>
+    <p>© 2025 UEFA Champions League Históricos. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
